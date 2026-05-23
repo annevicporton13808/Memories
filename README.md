@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📸 PhotoVault — Django Photo Album Management System
 
 A production-ready photo album management application built with Django, PostgreSQL, and Cloudinary — deployed on Render.
@@ -202,3 +203,6 @@ Open `http://127.0.0.1:8000/` in your browser.
 ## 📄 License
 
 MIT License — see `LICENSE` for details.
+=======
+# Memories
+>>>>>>> d6d26ee1e44f1e6830f3d1cfa44e663678ba42b6
